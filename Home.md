@@ -59,7 +59,8 @@
 
 ## 5. Диаграмма вариантов использования (Use Case Diagram)
 
-![image_2025-10-06_20-09-31](https://github.com/user-attachments/assets/a0e727cb-78e3-4e3f-936d-139302b7de76)
+<img width="646" height="365" alt="image" src="https://github.com/user-attachments/assets/f51e0a7f-d8ec-4e1e-a49c-1a48f33d2131" />
+
 
 
 
