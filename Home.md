@@ -184,4 +184,4 @@
 
 ## Приложение А. Проектные артефакты
 
-- <img width="542" height="351" alt="image" src="https://github.com/user-attachments/assets/eb3ae3c6-7724-410b-b16d-84dc62915d87" />
+<img width="542" height="351" alt="image" src="https://github.com/user-attachments/assets/eb3ae3c6-7724-410b-b16d-84dc62915d87" />
